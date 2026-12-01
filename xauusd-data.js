@@ -2,7 +2,7 @@
 window.XAUUSD_DATA = {
   "meta": {
     "pipelineVersion": "2.0.0",
-    "generatedAt": "2026-11-30T12:10:30+08:00",
+    "generatedAt": "2026-12-01T19:44:31+08:00",
     "timezone": "Asia/Kuala_Lumpur",
     "cadence": "daily",
     "expectedUpdateLocal": "07:10",
@@ -13,185 +13,185 @@ window.XAUUSD_DATA = {
       "xau": {
         "ok": true,
         "label": "Twelve Data XAU/USD",
-        "detail": "latest daily bar 2026-11-30",
-        "timestamp": "2026-11-30T12:10:30+08:00"
+        "detail": "latest daily bar 2026-12-01",
+        "timestamp": "2026-12-01T19:44:31+08:00"
       },
       "dxy": {
         "ok": true,
         "label": "Yahoo Finance DXY (fallback)",
         "detail": "DX-Y.NYB daily close",
-        "timestamp": "2026-11-30T12:10:30+08:00"
+        "timestamp": "2026-12-01T19:44:32+08:00"
       },
       "brent": {
         "ok": true,
         "label": "Yahoo Finance Brent (fallback)",
         "detail": "BZ=F daily close",
-        "timestamp": "2026-11-30T12:10:39+08:00"
+        "timestamp": "2026-12-01T19:44:40+08:00"
       },
       "board_EUR_USD": {
         "ok": true,
         "label": "Board EUR/USD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:11:30+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:45:31+08:00"
       },
       "board_GBP_USD": {
         "ok": true,
         "label": "Board GBP/USD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:11:40+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:45:41+08:00"
       },
       "board_USD_JPY": {
         "ok": true,
         "label": "Board USD/JPY",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:11:50+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:45:51+08:00"
       },
       "board_USD_CHF": {
         "ok": true,
         "label": "Board USD/CHF",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:12:00+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:46:02+08:00"
       },
       "board_AUD_USD": {
         "ok": true,
         "label": "Board AUD/USD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:12:10+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:46:12+08:00"
       },
       "board_USD_CAD": {
         "ok": true,
         "label": "Board USD/CAD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:12:20+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:46:22+08:00"
       },
       "board_NZD_USD": {
         "ok": true,
         "label": "Board NZD/USD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:12:30+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:46:32+08:00"
       },
       "board_EUR_GBP": {
         "ok": true,
         "label": "Board EUR/GBP",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:12:40+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:46:42+08:00"
       },
       "board_EUR_JPY": {
         "ok": true,
         "label": "Board EUR/JPY",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:12:51+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:46:52+08:00"
       },
       "board_GBP_JPY": {
         "ok": true,
         "label": "Board GBP/JPY",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:13:01+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:47:02+08:00"
       },
       "board_AUD_JPY": {
         "ok": true,
         "label": "Board AUD/JPY",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:13:11+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:47:12+08:00"
       },
       "board_EUR_AUD": {
         "ok": true,
         "label": "Board EUR/AUD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:13:21+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:47:22+08:00"
       },
       "board_XAG_USD": {
         "ok": false,
         "label": "Board XAG/USD",
         "detail": "404 Client Error: Not Found for url: https://api.twelvedata.com/time_series?symbol=XAG%2FUSD&interval=1day&outputsize=2&order=DESC&timezone=UTC&apikey=[REDACTED]",
-        "timestamp": "2026-11-30T12:13:36+08:00"
+        "timestamp": "2026-12-01T19:47:37+08:00"
       },
       "board_BTC_USD": {
         "ok": true,
         "label": "Board BTC/USD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:13:46+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:47:47+08:00"
       },
       "board_ETH_USD": {
         "ok": true,
         "label": "Board ETH/USD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:13:56+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:47:57+08:00"
       },
       "board_XAU_USD": {
         "ok": true,
         "label": "Board XAU/USD",
-        "detail": "provider bar 2026-11-30",
-        "timestamp": "2026-11-30T12:14:06+08:00"
+        "detail": "provider bar 2026-12-01",
+        "timestamp": "2026-12-01T19:48:07+08:00"
       },
       "us10y": {
         "ok": true,
         "label": "FRED DGS10",
-        "detail": "latest 2026-11-25",
-        "timestamp": "2026-11-30T12:14:06+08:00"
+        "detail": "latest 2026-11-27",
+        "timestamp": "2026-12-01T19:48:07+08:00"
       },
       "news": {
         "ok": true,
         "label": "NewsAPI",
-        "detail": "1 relevant recent items",
-        "timestamp": "2026-11-30T12:14:06+08:00"
+        "detail": "2 relevant recent items",
+        "timestamp": "2026-12-01T19:48:07+08:00"
       },
       "fedSpeeches": {
         "ok": true,
         "label": "Federal Reserve speeches",
         "detail": "5 official listings",
-        "timestamp": "2026-11-30T12:14:07+08:00"
+        "timestamp": "2026-12-01T19:48:08+08:00"
       }
     },
     "warnings": []
   },
-  "updated": "2026-11-30 12:10 MYT",
+  "updated": "2026-12-01 19:44 MYT",
   "session": "Daily verified snapshot · sourced data + labelled heuristic overlays",
   "price": {
-    "spot": 3671.66,
-    "change": 17.1,
-    "changePct": 0.47,
-    "dayRange": "3,647.14 - 3,703.98",
-    "monthPct": -11.18,
-    "yearPct": -15.56,
+    "spot": 3668.99,
+    "change": 38.18,
+    "changePct": 1.05,
+    "dayRange": "3,588.60 - 3,669.86",
+    "monthPct": -8.97,
+    "yearPct": -15.62,
     "ath": null,
-    "note": "Latest provider daily bar: 2026-11-30; rolling history used: 370 bars",
-    "latestDailyClose": 3671.66,
+    "note": "Latest provider daily bar: 2026-12-01; rolling history used: 370 bars",
+    "latestDailyClose": 3668.99,
     "priceType": "DAILY_CLOSE",
     "rollingHigh": 5595.46,
     "rollingWindowBars": 370,
-    "providerBarTime": "2026-11-30"
+    "providerBarTime": "2026-12-01"
   },
   "macro": [
     {
       "label": "DXY",
-      "value": "104.15",
-      "delta": "+0.13%",
-      "tone": "bad",
+      "value": "104.20",
+      "delta": "-0.18%",
+      "tone": "good",
       "note": "Yahoo Finance DX-Y.NYB; daily close (TD symbol unconfirmed)"
     },
     {
       "label": "US 10Y",
-      "value": "4.850%",
-      "delta": "-6.0 bp",
-      "tone": "good",
-      "note": "FRED DGS10 · 2026-11-25"
+      "value": "4.940%",
+      "delta": "+9.0 bp",
+      "tone": "bad",
+      "note": "FRED DGS10 · 2026-11-27"
     },
     {
       "label": "Brent",
-      "value": "$91.72",
-      "delta": "-3.90%",
+      "value": "$89.38",
+      "delta": "-6.56%",
       "tone": "good",
       "note": "Yahoo Finance BZ=F; daily close (TD catalog miss)"
     }
   ],
   "sentiment": {
-    "bias": "UPWARD",
-    "goldTone": "BULLISH",
-    "score": 0.18,
+    "bias": "DOWNWARD",
+    "goldTone": "BEARISH",
+    "score": -0.166,
     "confidence": 90,
     "summary": "Mechanical daily pressure model using sourced USD/yield moves plus a small observed XAU-momentum term. It is not a forecast or trade instruction.",
-    "netSpeechSignal": "UP",
+    "netSpeechSignal": "DOWN",
     "netSpeechPct": 0.0,
     "netNote": "Direction only. No fabricated percentage impact is assigned to headlines or speeches."
   },
@@ -232,11 +232,21 @@ window.XAUUSD_DATA = {
   },
   "news": [
     {
-      "time": "2026-11-29 02:14 UTC",
-      "title": "Lundin Gold Heads 3 Top Gold Stocks To Watch",
-      "summary": "Interest rate traders now expect central banks to keep borrowing costs high, potentially into the next decade. Cash in the bank may feel safer, yet inflation and higher funding costs can quietly erode purchasing power. That backdrop puts financially solid, lo…",
+      "time": "2026-11-30 11:04 UTC",
+      "title": "Gold Derives its Power from what it Denies the State",
+      "summary": "In an earlier article, a banker—government alliance created the Federal Reserve System to protect member banks from Panics brought on by bank counterfeiting. In the next installment, the Fed proved indispensable for funding American entry into World War I, th…",
       "source": "Biztoc.com",
-      "url": "https://biztoc.com/x/5ff4e4c2a2421354",
+      "url": "https://biztoc.com/x/059ed17f6714f7c0",
+      "impact": "neutral",
+      "signal": "NEUTRAL",
+      "impactPct": null
+    },
+    {
+      "time": "2026-11-30 07:59 UTC",
+      "title": "Gold poised for third monthly decline; US jobs data in focus",
+      "summary": "Spot gold rose 0.3% to $3,661.37 ‌per ounce, while US gold futures for December delivery gained 0.2% to $3,660.10.",
+      "source": "BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus/article71760203.ece",
       "impact": "neutral",
       "signal": "NEUTRAL",
       "impactPct": null
@@ -321,15 +331,15 @@ window.XAUUSD_DATA = {
   ],
   "levels": {
     "resistance": [
-      3660.53,
-      3666.51,
-      3671.42,
-      4066.53
+      3686.79,
+      3742.78,
+      3781.58,
+      4000.94
     ],
     "support": [
-      3649.64,
-      3644.73,
-      3638.75,
+      3592.01,
+      3553.21,
+      3497.23,
       3426.48
     ],
     "note": "Classic pivot levels from previous daily OHLC plus recent 20-day extreme; mechanical, not guarantees."
@@ -344,120 +354,120 @@ window.XAUUSD_DATA = {
         "assetClass": "fx",
         "group": "major",
         "ok": true,
-        "last": 1.09175,
-        "changePct": -0.19,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 1.092,
+        "changePct": 0.29,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "GBP/USD": {
         "symbol": "GBP/USD",
         "assetClass": "fx",
         "group": "major",
         "ok": true,
-        "last": 1.30879,
-        "changePct": -0.13,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 1.30732,
+        "changePct": 0.24,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "USD/JPY": {
         "symbol": "USD/JPY",
         "assetClass": "fx",
         "group": "major",
         "ok": true,
-        "last": 159.45577,
-        "changePct": -0.08,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 159.8245,
+        "changePct": 0.2,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "USD/CHF": {
         "symbol": "USD/CHF",
         "assetClass": "fx",
         "group": "major",
         "ok": true,
-        "last": 0.83769,
-        "changePct": 0.17,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 0.84049,
+        "changePct": -0.12,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "AUD/USD": {
         "symbol": "AUD/USD",
         "assetClass": "fx",
         "group": "major",
         "ok": true,
-        "last": 0.66463,
-        "changePct": -0.11,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 0.66531,
+        "changePct": 0.62,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "USD/CAD": {
         "symbol": "USD/CAD",
         "assetClass": "fx",
         "group": "major",
         "ok": true,
-        "last": 1.42612,
-        "changePct": 0.11,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 1.42615,
+        "changePct": -0.11,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "NZD/USD": {
         "symbol": "NZD/USD",
         "assetClass": "fx",
         "group": "major",
         "ok": true,
-        "last": 0.54564,
-        "changePct": -0.18,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 0.54437,
+        "changePct": 0.29,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "EUR/GBP": {
         "symbol": "EUR/GBP",
         "assetClass": "fx",
         "group": "minor",
         "ok": true,
-        "last": 0.83438,
-        "changePct": -0.04,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 0.83536,
+        "changePct": 0.06,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "EUR/JPY": {
         "symbol": "EUR/JPY",
         "assetClass": "fx",
         "group": "minor",
         "ok": true,
-        "last": 174.09522,
-        "changePct": -0.26,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 174.54268,
+        "changePct": 0.5,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "GBP/JPY": {
         "symbol": "GBP/JPY",
         "assetClass": "fx",
         "group": "minor",
         "ok": true,
-        "last": 208.64586,
-        "changePct": -0.24,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 208.94957,
+        "changePct": 0.44,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "AUD/JPY": {
         "symbol": "AUD/JPY",
         "assetClass": "fx",
         "group": "minor",
         "ok": true,
-        "last": 105.97367,
-        "changePct": -0.2,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 106.34082,
+        "changePct": 0.84,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "EUR/AUD": {
         "symbol": "EUR/AUD",
         "assetClass": "fx",
         "group": "minor",
         "ok": true,
-        "last": 1.64281,
-        "changePct": -0.06,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 1.64137,
+        "changePct": -0.33,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "XAG/USD": {
         "symbol": "XAG/USD",
@@ -474,30 +484,30 @@ window.XAUUSD_DATA = {
         "assetClass": "digital",
         "group": "digital",
         "ok": true,
-        "last": 60390.01,
-        "changePct": 0.63,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 61307.65,
+        "changePct": 2.84,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "ETH/USD": {
         "symbol": "ETH/USD",
         "assetClass": "digital",
         "group": "digital",
         "ok": true,
-        "last": 1674.87,
-        "changePct": 1.13,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 1712.05,
+        "changePct": 2.8,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       },
       "XAU/USD": {
         "symbol": "XAU/USD",
         "assetClass": "metal",
         "group": "metal",
         "ok": true,
-        "last": 3671.66,
-        "changePct": 0.47,
-        "barDate": "2026-11-30",
-        "detail": "provider bar 2026-11-30"
+        "last": 3668.99,
+        "changePct": 1.05,
+        "barDate": "2026-12-01",
+        "detail": "provider bar 2026-12-01"
       }
     }
   },
@@ -505,33 +515,29 @@ window.XAUUSD_DATA = {
   "pressure": [
     {
       "label": "USD daily move",
-      "level": "+0.13%",
-      "w": 16,
-      "dir": "down"
-    },
-    {
-      "label": "US 10Y daily move",
-      "level": "-6.0 bp",
-      "w": 50,
+      "level": "-0.18%",
+      "w": 22,
       "dir": "up"
     },
     {
+      "label": "US 10Y daily move",
+      "level": "+9.0 bp",
+      "w": 75,
+      "dir": "down"
+    },
+    {
       "label": "Observed XAU momentum",
-      "level": "+0.47%",
-      "w": 31,
+      "level": "+1.05%",
+      "w": 70,
       "dir": "up"
     }
   ],
   "priceSeries": {
     "label": "XAU/USD daily close (Twelve Data)",
     "unit": "USD / troy oz",
-    "yMin": 3481.42,
-    "yMax": 3885.95,
+    "yMin": 3496.19,
+    "yMax": 3748.11,
     "points": [
-      {
-        "x": "2026-11-17",
-        "y": 3846.8
-      },
       {
         "x": "2026-11-18",
         "y": 3723.73
@@ -582,7 +588,11 @@ window.XAUUSD_DATA = {
       },
       {
         "x": "2026-11-30",
-        "y": 3671.66
+        "y": 3630.81
+      },
+      {
+        "x": "2026-12-01",
+        "y": 3668.99
       }
     ]
   },
@@ -593,7 +603,7 @@ window.XAUUSD_DATA = {
     "yMax": 1,
     "points": [
       {
-        "x": "2026-11-30",
+        "x": "2026-12-01",
         "y": 0
       }
     ]
@@ -605,7 +615,7 @@ window.XAUUSD_DATA = {
     "yMax": 1,
     "points": [
       {
-        "x": "2026-11-30",
+        "x": "2026-12-01",
         "y": 0
       }
     ]
